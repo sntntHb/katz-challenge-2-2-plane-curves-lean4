@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Katz's Challenge 2.2, Variant (2) for Smooth Plane Curves",
+  "description": "This repository contains a complete, first-principles disproof and standalone Lean 4 formalization resolving Variant (2) of Challenge 2.2 from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
