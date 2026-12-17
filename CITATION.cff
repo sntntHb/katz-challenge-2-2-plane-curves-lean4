@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Katz's Challenge 2.2, Variant (2) for Smooth Plane Curves"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/katz-challenge-2-2-plane-curves-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
